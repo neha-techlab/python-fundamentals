@@ -37,6 +37,14 @@ Python is a high-level, interpreted programming language known for its simple sy
 * Accessing elements using indexing
 * Modifying list elements
 * Adding elements using append()
+ 
+6. Dictionary
+* Accessing dictionary values using keys
+* Updating an existing value
+* Adding a new key-value pair
+* Extracting all keys and values
+* Removing an item using pop()
+* Deleting an item using del
 
 Tools Used
 
